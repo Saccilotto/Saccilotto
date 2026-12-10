@@ -183,7 +183,8 @@ Parallel **Mandelbrot benchmarks** across C++ Threads, oneTBB, FastFlow, and SPa
 > 19th IEEE/ACM International Conference on Utility and Cloud Computing (**UCC 2026**), Florianópolis, Brazil, December 2026. Accepted, to appear.
 
 > 📄 **Sacilotto, A., Xavier, M. G., Becker, S., De Rose, C. A. F., Kao, O.** *"Cross-Application Interference Profiling in Consolidated Cloud Servers: Improving Portability, Overhead and Fidelity in IntP."*
-> 38th IEEE/SBC International Symposium on Computer Architecture and High Performance Computing (**SBAC-PAD 2026**), Madrid, Spain, 2026, pp. 242–252.
+> 38th IEEE/SBC International Symposium on Computer Architecture and High Performance Computing (**SBAC-PAD 2026**), Madrid, Spain, 2026, pp. 55-65.
+> [`doi:10.1109/SBAC-PAD70266.2026.00014`](https://doi.org/10.1109/SBAC-PAD70266.2026.00014)
 
 > 📄 **Kniest, D., Marcon, A. Z., Borges, J. A. de C., Sacilotto, A., Xavier, M. G., Ferreto, T. C., De Rose, C. A. F.** *"Avaliação Comparativa de Desempenho entre Contêineres e Máquinas Virtuais Baseadas em KVM"* (A comparative performance evaluation of containers and KVM-based virtual machines).
 > XXVII Simpósio em Sistemas Computacionais de Alto Desempenho (**SSCAD 2026**), SBC, 2026, pp. 413–427.
