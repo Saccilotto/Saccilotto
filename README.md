@@ -4,13 +4,13 @@
 
 ### `from kernel cycles to cloud regions`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Performance+%26+Infrastructure+Engineer+%40+Dell+Innovation+Center;MSc+Candidate+in+Parallel+%26+Distributed+Systems+%40+PUCRS;IEEE+PDP+2023+Published+Researcher;SBAC-PAD+2026+%E2%80%94+Presenting+in+Madrid;Profiling+the+kernel%2C+provisioning+the+cloud.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Performance+%26+Infrastructure+Engineer+%40+Dell+Innovation+Center;MSc+Candidate+in+Parallel+%26+Distributed+Systems+%40+PUCRS;IEEE+PDP+2023+Published+Researcher;SBAC-PAD+2026+Paper+Published+in+IEEE+Proceedings;Profiling+the+kernel%2C+provisioning+the+cloud.)](https://git.io/typing-svg)
 
 <p>
   <a href="https://www.linkedin.com/in/saccilotto/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sacilotto.andre@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://doi.org/10.1109/PDP59025.2023.00033"><img src="https://img.shields.io/badge/IEEE_PDP_2023-00629B?style=for-the-badge&logo=ieee&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/SBAC--PAD_2026-00629B?style=for-the-badge&logo=ieee&logoColor=white" />
+  <a href="https://doi.org/10.1109/SBAC-PAD70266.2026.00014"><img src="https://img.shields.io/badge/SBAC--PAD_2026-00629B?style=for-the-badge&logo=ieee&logoColor=white" /></a>
   <a href="https://orcid.org/0000-0002-1639-3238"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Porto_Alegre,_BR-009C3B?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
@@ -183,7 +183,8 @@ Parallel **Mandelbrot benchmarks** across C++ Threads, oneTBB, FastFlow, and SPa
 > 19th IEEE/ACM International Conference on Utility and Cloud Computing (**UCC 2026**), Florianópolis, Brazil, December 2026. Accepted, to appear.
 
 > 📄 **Sacilotto, A., Xavier, M. G., Becker, S., De Rose, C. A. F., Kao, O.** *"Cross-Application Interference Profiling in Consolidated Cloud Servers: Improving Portability, Overhead and Fidelity in IntP."*
-> 38th IEEE/SBC International Symposium on Computer Architecture and High Performance Computing (**SBAC-PAD 2026**), Madrid, Spain, 2026, pp. 242–252.
+> 38th IEEE/SBC International Symposium on Computer Architecture and High Performance Computing (**SBAC-PAD 2026**), Madrid, Spain, 2026, pp. 55-65.
+> [`doi:10.1109/SBAC-PAD70266.2026.00014`](https://doi.org/10.1109/SBAC-PAD70266.2026.00014)
 
 > 📄 **Kniest, D., Marcon, A. Z., Borges, J. A. de C., Sacilotto, A., Xavier, M. G., Ferreto, T. C., De Rose, C. A. F.** *"Avaliação Comparativa de Desempenho entre Contêineres e Máquinas Virtuais Baseadas em KVM"* (A comparative performance evaluation of containers and KVM-based virtual machines).
 > XXVII Simpósio em Sistemas Computacionais de Alto Desempenho (**SSCAD 2026**), SBC, 2026, pp. 413–427.
