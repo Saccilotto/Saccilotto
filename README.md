@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/saccilotto/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sacilotto.andre@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://doi.org/10.1109/PDP59025.2023.00033"><img src="https://img.shields.io/badge/IEEE_PDP_2023-00629B?style=for-the-badge&logo=ieee&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/SBAC--PAD_2026-00629B?style=for-the-badge&logo=ieee&logoColor=white" />
+  <a href="https://doi.org/10.1109/SBAC-PAD70266.2026.00014"><img src="https://img.shields.io/badge/SBAC--PAD_2026-00629B?style=for-the-badge&logo=ieee&logoColor=white" /></a>
   <a href="https://orcid.org/0000-0002-1639-3238"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Porto_Alegre,_BR-009C3B?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
