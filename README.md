@@ -4,7 +4,7 @@
 
 ### `from kernel cycles to cloud regions`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Performance+%26+Infrastructure+Engineer+%40+Dell+Innovation+Center;MSc+Candidate+in+Parallel+%26+Distributed+Systems+%40+PUCRS;IEEE+PDP+2023+Published+Researcher;SBAC-PAD+2026+%E2%80%94+Presenting+in+Madrid;Profiling+the+kernel%2C+provisioning+the+cloud.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Performance+%26+Infrastructure+Engineer+%40+Dell+Innovation+Center;MSc+Candidate+in+Parallel+%26+Distributed+Systems+%40+PUCRS;IEEE+PDP+2023+Published+Researcher;SBAC-PAD+2026+Paper+Published+in+IEEE+Proceedings;Profiling+the+kernel%2C+provisioning+the+cloud.)](https://git.io/typing-svg)
 
 <p>
   <a href="https://www.linkedin.com/in/saccilotto/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
